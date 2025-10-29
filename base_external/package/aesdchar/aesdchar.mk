@@ -1,7 +1,7 @@
 AESDCHAR_SITE  = 'git@github.com:lt47/assignments-3-and-later-lt47.git'
 AESDCHAR_SITE_METHOD = git
 AESDCHAR_GIT_SUBMODULES  = YES
-AESDCHAR_VERSION  = '0ee1f055ae99b06f8bf90ee22bcb9441e10851c9'
+AESDCHAR_VERSION  = '95cc31efb749ebf9c3addb7d694af2092bf8c761'
 
 AESDCHAR_MODULE_SUBDIRS = aesd-char-driver
 
